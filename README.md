@@ -10,3 +10,6 @@ Untuk mendeteksi aktivitas penebangan liar, diperlukan indikator yang dapat mere
 - MATLAB 
 - Telegram 
 - Google Sheets
+
+# Link Video Documentation
+https://www.youtube.com/watch?si=zcpCiZTb40u-1xZv&v=Jidpvyhyt1I&feature=youtu.be
